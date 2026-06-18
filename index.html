@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GadgetHub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- DATA DIRI -->
+<div class="biodata">
+    <h2>Data Diri Mahasiswa</h2>
+    <p><b>Nama :</b> Putri Akhir Damayanti</p>
+    <p><b>Kelas :</b> SI-4H</p>
+    <p><b>Mata Kuliah :</b> IMK</p>
+    <p><b>Dosen :</b> Dewi Maharani S.Kom.,M.Kom</p>
+    <p><b>Alamat :</b> Kisaran, Sumatera Utara</p>
+</div>
+
+<header>
+    <div class="logo">GADGETHUB</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#produk">Products</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    
+        <button onclick="lihatKeranjang()">
+            🛒 Keranjang (<span id="jumlahCart">0</span>)
+        </button>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+    <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=700"
+            alt="Hero">
+    </div>
+
+    <div class="hero-text">
+        <h1>HERO BANNER</h1>
+        <h2>(Latest Sale)</h2>
+        <p>Dapatkan berbagai gadget terbaru dengan harga terbaik.</p>
+
+        <button onclick="shopNow()">SHOP NOW</button>
+    </div>
+</section>
+
+<!-- PRODUK -->
+<section id="produk">
+
+    <h2 class="judul">Produk Terbaru</h2>
+
+    <div class="product-container">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=300">
+            <h3>Laptop Asus</h3>
+            <p>Rp 8.000.000</p>
+            <button onclick="addCart('Laptop Asus')">ADD TO CART</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=300">
+            <h3>Smartphone</h3>
+            <p>Rp 4.500.000</p>
+            <button onclick="addCart('Smartphone')">ADD TO CART</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=300">
+            <h3>Headset</h3>
+            <p>Rp 500.000</p>
+            <button onclick="addCart('Headset')">ADD TO CART</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=300">
+            <h3>Smartwatch</h3>
+            <p>Rp 1.500.000</p>
+            <button onclick="addCart('Smartwatch')">ADD TO CART</button>
+        </div>
+
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="info">
+    <h2>About</h2>
+    <p>
+        GadgetHub merupakan toko online yang menyediakan berbagai
+        kebutuhan gadget modern dengan kualitas terbaik.
+    </p>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="info">
+    <h2>Contact</h2>
+    <p>Email : putriakhir@gmail.com</p>
+    <p>WhatsApp : 081234567890</p>
+
+    <button onclick="hubungiKami()">Hubungi Kami</button>
+</section>
+
+<!-- FOOTER -->
+<footer>
+
+    <div>
+        <h3>Help Center</h3>
+        <button onclick="faq()">FAQ</button>
+    </div>
+
+    <div>
+        <h3>Chatbot</h3>
+        <button onclick="chatbot()">Live Chat Support</button>
+    </div>
+
+    <section class="info">
+        <h2>Keranjang Belanja</h2>
+    
+        <ul id="cartList">
+            <li>Belum ada produk.</li>
+        </ul>
+    
+        <h3>Total Item: <span id="totalItem">0</span></h3>
+    
+        <button onclick="checkout()">
+            Checkout
+        </button>
+    </section>
+    
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
